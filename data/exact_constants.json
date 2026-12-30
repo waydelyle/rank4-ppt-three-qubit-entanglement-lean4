@@ -1,0 +1,36 @@
+{
+  "description": "High-precision constants for the Type II Case 3 non-LMM rank-4 PPT projector optimization and k = 7/6 symmetric-extension witness. Rounded to 50 decimal places with verified absolute error < 5e-51.",
+  "defining_cubic": "20*y^3 + 16*y^2 - 3*y - 1 = 0",
+  "constants_50dp": {
+    "y_star": "0.29320295729974034089948858969619754161089685061575",
+    "lambda_max_nonlmm_typeII": "0.34897411054013900669432628960942317744318487907599",
+    "a_star": "0.22518532830007966349830586228139457155761123263803",
+    "u_star_eq_v_star": "0.63133440888072200972155045328440705697127029811241",
+    "lambda_k_7_6": "0.34895044561511222624821416469020004041976176441852"
+  },
+  "exact_k_7_6": {
+    "d": 5793313,
+    "t0_symbolic": "sqrt(5793313)/3697",
+    "t1_multiplier": "1001/1000",
+    "y0": "1105/3697",
+    "H0": "3024/3697",
+    "quartic_residual_at_t1": "114330580074194179233/50529889873000000000000",
+    "extension_U_block_formula": "10^(-9) * 29505092 * (X otimes X - i * Y otimes Y)",
+    "extension_antidiagonal_phases": [
+      "1+i",
+      "1-i",
+      "1-i",
+      "1+i"
+    ],
+    "extension_pt_ranks": {
+      "none": 12,
+      "A1": 16,
+      "A2": 16,
+      "B": 12,
+      "C": 12,
+      "A1_A2": 12,
+      "A1_B": 16,
+      "A1_C": 16
+    }
+  }
+}

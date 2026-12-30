@@ -1,0 +1,6 @@
+name = "rank4_ppt"
+version = "0.1.0"
+defaultTargets = ["Rank4PPT"]
+
+[[lean_lib]]
+name = "Rank4PPT"

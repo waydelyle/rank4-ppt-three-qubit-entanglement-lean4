@@ -1,0 +1,58 @@
+{
+  "title": "Rank-4 Three-Qubit PPT States: Type I Projectors Below 1 - 1/sqrt(2), Type II Filter Bounds, White-Noise Symmetric-Extension Gap, and Lean 4.36.0 Formalization",
+  "upload_type": "dataset",
+  "version": "v1.0.0",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "description": "Analytic white-noise separability thresholds, exact algebraic certificates, and an Init-only Lean 4.36.0 formalization (547 explicit theorems, 748 total explicit source declarations, zero Mathlib dependencies, zero sorry, zero native_decide) for three-qubit rank-4 positive-partial-transpose (PPT) projectors and two unequal-spectrum Type II filter subclasses. Key results: (1) Every entangled Type I rank-4 PPT projector, without any locally maximally mixed (LMM) assumption, satisfies lambda_* < 1 - 1/sqrt(2) strictly, with 1 - 1/sqrt(2) as the unattained supremum even in the non-LMM Type I projector subclass. (2) Exhaustion of projector-preserving local filters classifies entangled Type II rank-4 PPT projectors into three exhaustive normal-form families up to local unitaries and qubit permutations (containing infinitely many local-unitary orbits). Specializing the three-qubit X-state separability theorem of Han and Kye (2016, arXiv:1610.06645, Theorem 4.1) and Chen, Han, and Kye (2017, doi:10.1088/1751-8121/aa7f9a, Theorem 3.2, eq. 21) yields the exact Case 1, 2, and 3 criteria and the exact non-LMM Type II projector maximum 0.34897411054013900669432628960942317744318487907599 (from the unique positive root of 20 y^3 + 16 y^2 - 3 y - 1 = 0), while the overall Type II projector maximum remains 1 - 1/sqrt(3) (known from Cianciaruso, Bromley, and Adesso 2015, arXiv:1507.01600; accompanied by an exact Q(sqrt(3))[i] Sym^2(A) dual certificate). (3) At k = 7/6 on Case 3, an exact 16 x 16 rational Q[i] matrix proves a strict symmetric-extension (DPS) gap for the full-rank noisy mixture rho(t_1) on the white-noise ray of the rank-4 PPT projector across all 16 partial transposes. (4) Unequal-spectrum Type II noise upper bounds <= 1 - 1/sqrt(3) hold for arbitrary common-axis 3-site boosts and arbitrary single-site complex Hermitian filters; the general unequal-spectrum question remains open. Honest formalization scope: Lean 4.36.0 proves necessity for tilted Type I and Type II Case 2, both directions of the Case 3 quartic criterion (for y < 1 given a fourth root) and the signed octahedron, the 6D section duality, and concrete certificates; sufficiency for tilted Type I and Case 2 and the unrestricted classification remain analytic outside Lean.",
+  "keywords": [
+    "quantum entanglement",
+    "bound entanglement",
+    "positive partial transpose",
+    "three-qubit states",
+    "rank-4 PPT projectors",
+    "white-noise tolerance",
+    "symmetric extensions",
+    "Lean 4",
+    "formal verification",
+    "X-states"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1088/1751-8121/aa7f9a",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:1610.06645",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2611.24473",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2605.19530",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1212.5036",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1507.01600",
+      "relation": "cites",
+      "scheme": "arxiv"
+    }
+  ]
+}
