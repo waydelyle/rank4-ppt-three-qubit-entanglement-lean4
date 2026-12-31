@@ -1,7 +1,7 @@
 {
   "title": "Rank-4 Three-Qubit PPT States: Type I Projectors Below 1 - 1/sqrt(2), Type II Filter Bounds, White-Noise Symmetric-Extension Gap, and Lean 4.36.0 Formalization",
   "upload_type": "dataset",
-  "version": "v1.0.0",
+  "version": "v1.0.1",
   "license": "MIT",
   "creators": [
     {
